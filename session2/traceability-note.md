@@ -12,10 +12,11 @@ A traceability note template is added to document
 change requests and track related commits and pull requests.
 
 ## Related Commit
-- To be updated after commit.
+- b6acf05 – Add Session 2 traceability note template
 
 ## Related Pull Request
-- To be updated after pull request creation.
+- #2 – Add Session 2 traceability note template
+- Status: Merged
 
 ## Verification
 - [ ] File created
